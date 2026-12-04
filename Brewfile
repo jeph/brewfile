@@ -19,6 +19,7 @@ brew "himalaya"
 brew "homeassistant-cli"
 brew "hyperb1iss/tap/unifly", trusted: true
 brew "imagemagick" # yazi dependency
+brew "jeph/tap/venmo", trusted: true
 brew "jq"
 brew "lsd"
 brew "mas"
@@ -76,6 +77,7 @@ cask "home-assistant"
 cask "iina"
 cask "insta360-link-controller"
 cask "insta360-studio"
+cask "jeph/tap/casper", trusted: true
 cask "jetbrains-toolbox"
 cask "keka"
 cask "lunar"
