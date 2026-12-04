@@ -5,6 +5,7 @@ brew "bottom"
 brew "can1357/tap/omp", trusted: true
 brew "chezmoi"
 brew "cocoapods"
+brew "curl"
 brew "fastfetch"
 brew "fd"
 brew "ffmpeg"
@@ -22,6 +23,7 @@ brew "imagemagick" # yazi dependency
 brew "jeph/tap/venmo", trusted: true
 brew "jq"
 brew "lsd"
+brew "make"
 brew "mas"
 brew "micro"
 brew "neovim"
@@ -31,6 +33,7 @@ brew "pnpm"
 brew "poppler" # yazi dependency
 brew "resvg" # yazi dependency
 brew "ripgrep"
+brew "rsync"
 brew "rustup"
 brew "sdkman/tap/sdkman-cli", trusted: true
 brew "sevenzip" # yazi dependency
