@@ -105,6 +105,7 @@ mas "Magnet", id: 441258766
 mas "MainStage", id: 634159523
 mas "Motion", id: 434290957
 mas "Photomator", id: 1444636541
+mas "Pixelmator Pro", id: 1289583905
 mas "Screens 5", id: 1663047912
 mas "Telegram", id: 747648890
 mas "TextSniper", id: 1528890965
