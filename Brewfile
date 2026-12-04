@@ -74,7 +74,6 @@ cask "iina"
 cask "insta360-link-controller"
 cask "insta360-studio"
 cask "jeph/tap/casper", trusted: true
-cask "jetbrains-toolbox"
 cask "keka"
 cask "lunar"
 cask "netspot"
