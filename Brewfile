@@ -97,7 +97,6 @@ cask "wechat"
 cask "zed"
 
 mas "Compressor", id: 424390742
-mas "Dory - App Switcher", id: 6746273626
 mas "Final Cut Pro", id: 424389933
 mas "Logic Pro", id: 634148309
 mas "LosslessCut", id: 1505323402
