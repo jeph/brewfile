@@ -100,7 +100,6 @@ cask "wechat"
 cask "zed"
 
 mas "Compressor", id: 424390742
-mas "Darkroom", id: 953286746
 mas "Dory - App Switcher", id: 6746273626
 mas "Final Cut Pro", id: 424389933
 mas "Logic Pro", id: 634148309
@@ -108,6 +107,7 @@ mas "LosslessCut", id: 1505323402
 mas "Magnet", id: 441258766
 mas "MainStage", id: 634159523
 mas "Motion", id: 434290957
+mas "Photomator", id: 1444636541
 mas "Screens 5", id: 1663047912
 mas "Telegram", id: 747648890
 mas "TextSniper", id: 1528890965
