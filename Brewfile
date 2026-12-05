@@ -102,11 +102,14 @@ cask "zed"
 
 mas "Compressor", id: 424390742
 mas "Final Cut Pro", id: 424389933
+mas "Keynote", id: 361285480
 mas "Logic Pro", id: 634148309
 mas "LosslessCut", id: 1505323402
 mas "Magnet", id: 441258766
 mas "MainStage", id: 634159523
 mas "Motion", id: 434290957
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "Photomator", id: 1444636541
 mas "Pixelmator Pro", id: 1289583905
 mas "Screens 5", id: 1663047912
