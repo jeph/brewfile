@@ -12,6 +12,7 @@ brew "ffmpeg"
 brew "fnm"
 brew "fzf"
 brew "gh"
+brew "ghidra"
 brew "git"
 brew "git-delta"
 brew "hashicorp/tap/terraform", trusted: true
