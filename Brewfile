@@ -27,6 +27,8 @@ brew "make"
 brew "mas"
 brew "micro"
 brew "neovim"
+brew "openai/tools/softnet", trusted: true # tart dependency
+brew "openai/tools/tart", trusted: true
 brew "oven-sh/bun/bun", trusted: true
 brew "plaid/plaid-cli/plaid", trusted: true
 brew "pnpm"
