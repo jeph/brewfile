@@ -66,6 +66,7 @@ cask "cuadriver"
 cask "devutils"
 cask "discord"
 cask "firefox"
+cask "flutter"
 cask "folx"
 cask "font-cascadia-mono" # octant glyph fallback for herdr-app
 cask "font-hack-nerd-font"
